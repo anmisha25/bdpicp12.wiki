@@ -1,2 +1,3 @@
 THIS is ICP 12
 ![](https://github.com/anmisha25/bdpicp12/blob/master/1.PNG)
+![](https://github.com/anmisha25/bdpicp12/blob/master/2.PNG)
