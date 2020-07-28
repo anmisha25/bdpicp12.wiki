@@ -10,5 +10,6 @@ THIS is ICP 12
 ![](https://github.com/anmisha25/bdpicp12/blob/master/9.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/10.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/11.PNG)
-
+![](https://github.com/anmisha25/bdpicp12/blob/master/12.PNG)
+![](https://github.com/anmisha25/bdpicp12/blob/master/13.PNG)
 
