@@ -18,9 +18,11 @@ We have removed the duplicates using the method dropDuplicates method however th
 4)Naming the columns
 We have used the withColumnRenamed method which takes two arguments existing name and new name that we need to change.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/11.PNG)
-5)Output the Dataframe
+Motif Findings
+We can find the structural pattern of the graph using the Motif findings.We have found the pattern which have the edges in Bi-directional that is  from a to b and  b to a.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/12.PNG)
-
+stateful Query
+We have found the edges that have the duration > 500 between the Source and Destination stations.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/13.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/14.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/15.PNG)
