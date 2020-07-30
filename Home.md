@@ -1,4 +1,6 @@
 THIS is ICP 12
+1)Import the dataset as a csv file and create data framesdirectly on import then create graph out of the data frame created.
+we created graphs using those edges and vertices.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/1.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/2.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/3.PNG)
