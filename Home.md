@@ -9,10 +9,18 @@ we created graphs using those edges and vertices.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/6.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/7.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/8.PNG)
+2)Concatenate chunks into list & convert to DataFrame
+The lat and long columns in the data are concatenated  and then are  converted to dataframe using the lit method.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/9.PNG)
+3)Remove dupicates
+We have removed the duplicates using the method dropDuplicates method however the data doesn't have any duplicates.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/10.PNG)
+4)Naming the columns
+We have used the withColumnRenamed method which takes two arguments existing name and new name that we need to change.
 ![](https://github.com/anmisha25/bdpicp12/blob/master/11.PNG)
+5)Output the Dataframe
 ![](https://github.com/anmisha25/bdpicp12/blob/master/12.PNG)
+
 ![](https://github.com/anmisha25/bdpicp12/blob/master/13.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/14.PNG)
 ![](https://github.com/anmisha25/bdpicp12/blob/master/15.PNG)
